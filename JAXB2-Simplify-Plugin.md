@@ -2,11 +2,6 @@
 
 This plugin allows simplifying "complex" properties (ex. `aOrBOrC` generated from repeatable choices) into several "simple" properties (ex. `a`, `b`, `c`).
 
-# Activation
-
-
-> You also have to turn on the extension mode with `-extension` to use the plugin.
-
 # Usage
 
 * [[Add JAXB2 Basics|Using JAXB2 Basics Plugins]] to your build
