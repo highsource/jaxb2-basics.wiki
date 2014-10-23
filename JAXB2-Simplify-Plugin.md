@@ -11,7 +11,8 @@ The plugin is activated by the **`-Xsimplify`** command line option.
 # Usage
 
 * Declare `http://jaxb2-commons.dev.java.net/basic/simplify` as an extension namespace.
-  * In the schema directly:
+
+In the schema directly:
 
 ```xml
 <xs:schema ...
@@ -23,7 +24,7 @@ The plugin is activated by the **`-Xsimplify`** command line option.
 </xs:schema>
 ```
 
-  * Or in the bindings file:
+Or in the bindings file:
 
 ```xml
 <jaxb:bindings ...
