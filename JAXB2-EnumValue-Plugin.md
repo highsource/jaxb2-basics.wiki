@@ -42,7 +42,7 @@ public enum IssueJIIB38Type
 }
 ```
 
-# Activation
+# Usage
 
-* Please read [[Using JAXB2 Basics Plugins]].
+* [[Add|Using JAXB2 Basics Plugins]] JAXB2 Basics to your build.
 * Use the `-XenumValue` argument to activate the plugin.
