@@ -65,7 +65,9 @@ By default, XJC will generate complex properties modelling several references or
         @XmlElementRef(name = "b", type = JAXBElement.class)
     })
     protected List<JAXBElement<SomeType>> aOrB;
+```
 
+```java
     @XmlElements({
         @XmlElement(name = "a", type = String.class)
         @XmlElement(name = "b", type = Integer.class),
@@ -107,6 +109,16 @@ Normally this would generate a complex elements property:
 ```
 
 Note that it models two elements with different names and types in one property. if you want to avoid this, you can use the `simplify:as-element-property` customization:
+
+* In the bindings file:
+
+```xml
+<jaxb:bindings node="xs:complexType[@name='typeWithElementsProperty']/xs:choice">
+	<simplify:as-element-property/>
+</jaxb:bindings>
+```
+
+* Directly in the schema:
 
 ```xml
 	<xs:complexType name="typeWithElementsProperty">
@@ -162,6 +174,16 @@ Not that in the case of a reference property, you have to customize one of the `
 
 ### As element properties
 
+* In the bindings file:
+
+```xml
+<jaxb:bindings node="xs:complexType [@name='typeWithReferencesProperty']/xs:choice/xs:element[@name='a']">
+	<simplify:as-element-property/>
+</jaxb:bindings>
+```
+
+* In the schema:
+
 ```xml
 	<xs:complexType name="typeWithReferencesProperty">
 		<xs:choice maxOccurs="unbounded">
@@ -176,6 +198,8 @@ Not that in the case of a reference property, you have to customize one of the `
 		</xs:choice> 
 	</xs:complexType>
 ```
+
+Result:
 
 ```java
     @XmlElement(name = "a")
