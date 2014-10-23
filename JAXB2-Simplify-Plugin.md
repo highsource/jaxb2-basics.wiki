@@ -31,8 +31,7 @@ Or in the bindings file:
 	xmlns:jaxb="http://java.sun.com/xml/ns/jaxb"
 	xmlns:xs="http://www.w3.org/2001/XMLSchema"
 	xmlns:simplify="http://jaxb2-commons.dev.java.net/basic/simplify"
-	jaxb:extensionBindingPrefixes="... simplify"
-	jaxb:version="2.1">
+	jaxb:extensionBindingPrefixes="... simplify">
 
 </jaxb:bindings>
 ```
