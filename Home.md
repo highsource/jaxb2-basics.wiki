@@ -13,7 +13,7 @@ JAXB2 Basics is an [open source](https://github.com/highsource/jaxb2-basics/blob
 * AutoInheritance Plugin - makes classes derived from global elements or complex types extend or implement certain classes or interfaces automatically.
 * Setters Plugin - generates setters for collections.
 * [[Simplify Plugin|JAXB2 Simplify Plugin]] - simplifies weird properties like `aOrBOrC`.
-* EnumValue Plugin - makes all the generated enums implement the `EnumValue<T>` interface.
+* [[EnumValue Plugin|JAXB2 EnumValue Plugin]] - makes all the generated enums implement the `EnumValue<T>` interface.
 * JAXBIndex Plugin - generated `jaxb.index` files listing schema-derived classes.
 
 Documentation is currently being moved from the old site:
