@@ -2,6 +2,10 @@
 
 JAXB2 Basics is an [open source](https://github.com/highsource/jaxb2-basics/blob/master/LICENSE) project which provides useful plugins and tools for [JAXB 2.x reference implementation](https://jaxb.java.net/).
 
+## Using JAXB2 Basics Plugins
+
+* [[Using JAXB2 Basics Plugins]]
+
 ## JAXB2 Basics Plugins
 * Equals Plugin - generates reflection-free `equals(...)` method.
 * HashCode Plugin - generates reflection-free `hashCode()` method.
