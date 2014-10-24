@@ -4,7 +4,7 @@ By default, XJC does not generate setters for collection. JAXB2 Setters Plugin g
 
 # Usage
 
-* [[Add|Using JAXB2 Basics Plugin]] JAXB2 Basics to your build.
+* [[Add|Using JAXB2 Basics Plugins]] JAXB2 Basics to your build.
 * The plugin is activated by the `-Xsetters` command line option.
 
 You can also use the `-Xsetters-mode=accessor` or `-Xsetters-mode=direct` options to configure the generation modes.
