@@ -4,7 +4,7 @@ JAXB2 Basics is an [open source](https://github.com/highsource/jaxb2-basics/blob
 
 # Documentation
 
-## Using JAXB2 Basics Plugins
+## Using JAXB2 Basics
 
 * [[Using JAXB2 Basics Plugins]]
 
