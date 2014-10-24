@@ -4,7 +4,12 @@ JAXB2 Basics is an [open source](https://github.com/highsource/jaxb2-basics/blob
 
 # Documentation
 
+## Using JAXB2 Basics Plugins
+
 * [[Using JAXB2 Basics Plugins]]
+
+## JAXB2 Basics Plugins
+
 * Equals Plugin - generates reflection-free `equals(...)` method.
 * HashCode Plugin - generates reflection-free `hashCode()` method.
 * ToString Plugin - generates reflection-free `toString()` methods.
