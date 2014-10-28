@@ -235,10 +235,10 @@ Element properties are simpler to work with than reference properties, but you m
 * The plugin does not support class references:
 
 ```xml
-	<xs:element name="issueJIIB44DummyClassRef" type="issueJIIB44DummyType">
+	<xs:element name="myElement" type="MyElementType">
 		<xs:annotation>
 			<xs:appinfo>
-				<jaxb:class ref="org.jvnet.jaxb2_commons.tests.issues.IssueJIIB44DummyClassRef"/>
+				<jaxb:class ref="com.acme.foo.MyClass"/>
 			</xs:appinfo>
 		</xs:annotation>
 	</xs:element>
