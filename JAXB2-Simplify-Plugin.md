@@ -32,6 +32,7 @@ Or in the bindings file:
 </jaxb:bindings>
 ```
 * Use `simplify:as-element-property` or `simplify:as-reference-property` customization elements to specify, which properties you want to simplify. You can configure this elements directly in schema or in the bindings file.
+* If you have trouble placing these customizations on the property, you may place them inside `simplify:property` customization with `@name='myProperty'` attribute on the class.
 
 # Reference
 
@@ -114,6 +115,15 @@ Note that it models two elements with different names and types in one property.
 </jaxb:bindings>
 ```
 
+Alternatively place your customization on the type:
+
+```xml
+<jaxb:bindings node="xs:complexType[@name='typeWithElementsProperty']">
+	<simplify:property name="aOrB">
+		<simplify:as-element-property/>
+	</simplify:property>
+</jaxb:bindings>
+```
 * Directly in the schema:
 
 ```xml
@@ -130,6 +140,23 @@ Note that it models two elements with different names and types in one property.
 	</xs:complexType>
 ```
 
+Alternatively:
+
+```xml
+	<xs:complexType name="typeWithElementsProperty">
+		<xs:annotation>
+			<xs:appinfo>
+				<simplify:property name="aOrB">
+					<simplify:as-element-property/>
+				</simplify:property>
+			</xs:appinfo>
+		</xs:annotation>
+		<xs:choice maxOccurs="unbounded">
+			<xs:element name="a" type="xs:string"/>
+			<xs:element name="b" type="xs:int"/>
+		</xs:choice> 
+	</xs:complexType>
+```
 This will split one complex property into two simple ones:
 
 ```java
@@ -178,6 +205,16 @@ Not that in the case of a reference property, you have to customize one of the `
 </jaxb:bindings>
 ```
 
+Alternatively:
+
+```xml
+<jaxb:bindings node="xs:complexType [@name='typeWithReferencesProperty']">
+	<simplify:property name="aOrB">
+		<simplify:as-element-property/>
+	</simplify:property>
+</jaxb:bindings>
+```
+
 * In the schema:
 
 ```xml
@@ -195,6 +232,23 @@ Not that in the case of a reference property, you have to customize one of the `
 	</xs:complexType>
 ```
 
+Alternatively:
+
+```xml
+	<xs:complexType name="typeWithReferencesProperty">
+		<xs:annotation>
+			<xs:appinfo>
+				<simplify:property name="aOrB">
+					<simplify:as-element-property/>
+				</simplify:property>
+			</xs:appinfo>
+		</xs:annotation>
+		<xs:choice maxOccurs="unbounded">
+			<xs:element name="a" type="someType"/>
+			<xs:element name="b" type="someType"/>
+		</xs:choice> 
+	</xs:complexType>
+```
 Result:
 
 ```java
@@ -221,6 +275,25 @@ Result:
 	</xs:complexType>
 ```
 
+Alternatively:
+
+```xml
+	<xs:complexType name="typeWithReferencesProperty">
+		<xs:annotation>
+			<xs:appinfo>
+				<simplify:property name="aOrB">
+					<simplify:as-reference-property/>
+				</simplify:property>
+			</xs:appinfo>
+		</xs:annotation>
+		<xs:choice maxOccurs="unbounded">
+			<xs:element name="a" type="someType"/>
+			<xs:element name="b" type="someType"/>
+		</xs:choice> 
+	</xs:complexType>
+```
+
+Result:
 ```java
     @XmlElementRef(name = "a", type = JAXBElement.class)
     protected List<JAXBElement<SomeType>> a;
