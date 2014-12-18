@@ -10,8 +10,10 @@ JAXB2 Basics is an [open source](https://github.com/highsource/jaxb2-basics/blob
 
 ## JAXB2 Basics Plugins
 
-* Equals Plugin - generates reflection-free `equals(...)` method.
-* HashCode Plugin - generates reflection-free `hashCode()` method.
+* [[JAXB2 SimpleEquals Plugin]] - generates runtime-free reflection-free `equals(...)` methods.
+* [[JAXB2 HashCode Plugin]] - generates runtime-free reflection-free `hashCode()` methods.
+* Equals Plugin - generates reflection-free `equals(...)` methods.
+* HashCode Plugin - generates reflection-free `hashCode()` methods.
 * ToString Plugin - generates reflection-free `toString()` methods.
 * Copyable Plugin - generates reflection-free `copy(...)` deep copying.
 * Mergeable Plugin - generates reflection-free `merge(...)` methods to merge data from two source objects into the given object.
