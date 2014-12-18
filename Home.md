@@ -31,4 +31,4 @@ http://confluence.highsource.org/display/J2B/Documentation
 
 ## Credits ##
 
-* Many thanks to **James Annesley** for his ideas and help with the [[JAXB2 SimpleEquals Plugin]] and [[JAXB2 SimpleHashCode Plugin]].
+* Many thanks to **James Annesley** for his ideas and help with the [[JAXB2 SimpleEquals Plugin]] and the [[JAXB2 SimpleHashCode Plugin]].
