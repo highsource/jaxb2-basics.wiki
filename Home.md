@@ -27,6 +27,6 @@ Documentation is currently being moved from the old site:
 
 http://confluence.highsource.org/display/J2B/Documentation
 
-## Credits
+## Credits ##
 
-* Many thanks to James Annesley for his insights and help with the [[Simple Equals Plugin]] and [[Simple HashCode Plugin]].
+* Many thanks to **James Annesley** for his ideas and help with the [[Simple Equals Plugin]] and [[Simple HashCode Plugin]].
