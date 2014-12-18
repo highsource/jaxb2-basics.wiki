@@ -26,3 +26,7 @@ JAXB2 Basics is an [open source](https://github.com/highsource/jaxb2-basics/blob
 Documentation is currently being moved from the old site:
 
 http://confluence.highsource.org/display/J2B/Documentation
+
+## Credits
+
+* Many thanks to James Annesley for his insights and help with the [[Simple Equals Plugin]] and [[Simple HashCode Plugin]].
