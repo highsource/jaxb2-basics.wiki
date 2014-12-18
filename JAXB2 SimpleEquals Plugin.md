@@ -4,7 +4,7 @@ Adds deep, reflection-free, runtime-free `equals(...)` methods to the schema-der
 
 This plugin also handles `JAXBElement`s and, arrays and primitive types to generate the best possible `equals(...)` methods.
 
-Unlike the [[Equals Plugin]], this plugin does not require runtime. But at the same time the generated methods do not accept locators or strategies.
+Unlike the [[JAXB2 Equals Plugin]], this plugin does not require runtime libraries. But at the same time the generated methods do not accept locators or strategies.
 
 ## Usage ##
 
