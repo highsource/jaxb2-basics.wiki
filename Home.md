@@ -1,4 +1,4 @@
-# JAXB2 Basics
+# JAXB2 Basic
 
 JAXB2 Basics is an [open source](https://github.com/highsource/jaxb2-basics/blob/master/LICENSE) project which provides useful plugins and tools for [JAXB 2.x reference implementation](https://jaxb.java.net/).
 
@@ -29,4 +29,4 @@ http://confluence.highsource.org/display/J2B/Documentation
 
 ## Credits ##
 
-* Many thanks to **James Annesley** for his ideas and help with the [[Simple Equals Plugin]] and [[Simple HashCode Plugin]].
+* Many thanks to **James Annesley** for his ideas and help with the [[JAXB2 SimpleEquals Plugin]] and [[JAXB2 SimpleHashCode Plugin]].
