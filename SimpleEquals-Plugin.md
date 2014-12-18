@@ -8,7 +8,9 @@ Unlike the [[Equals Plugin]], this plugin does not require runtime. But at the s
 
 ## Usage ##
 
-Activate the plugin using the `-XsimpleEquals` switch.
+* Activate the plugin using the `-XsimpleEquals` switch.
+
+See [[Using JAXB2 Basics Plugins]].
 
 ## Example ##
 
