@@ -11,7 +11,7 @@ JAXB2 Basics is an [open source](https://github.com/highsource/jaxb2-basics/blob
 ## JAXB2 Basics Plugins
 
 * [[JAXB2 SimpleEquals Plugin]] - generates runtime-free reflection-free `equals(...)` methods.
-* [[JAXB2 HashCode Plugin]] - generates runtime-free reflection-free `hashCode()` methods.
+* [[JAXB2 SimpleHashCode Plugin]] - generates runtime-free reflection-free `hashCode()` methods.
 * Equals Plugin - generates reflection-free `equals(...)` methods.
 * HashCode Plugin - generates reflection-free `hashCode()` methods.
 * ToString Plugin - generates reflection-free `toString()` methods.
