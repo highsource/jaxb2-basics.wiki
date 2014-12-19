@@ -14,4 +14,6 @@ See [[Using JAXB2 Basics Plugins]].
 
 ## Example ##
 
-See the following [[test project|https://github.com/highsource/jaxb2-basics/tree/master/tests/simple-hashCode-equals-01]] for usage example.
+* [Example of the generated code](https://gist.github.com/highsource/facf68ce12a4eca50d5c)
+* See the [[`po-simple` sample project|Sample Project po-simple]]
+* See the following [[test project|https://github.com/highsource/jaxb2-basics/tree/master/tests/simple-hashCode-equals-01]] for usage example.
