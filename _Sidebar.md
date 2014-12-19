@@ -14,6 +14,7 @@
   * [[Simplify Plugin|JAXB2 Simplify Plugin]]
   * [[EnumValue Plugin|JAXB2 EnumValue Plugin]]
   * [[JAXBIndex Plugin|JAXB2 JAXBIndex Plugin]]
+  * [[FixJAXB1058 Plugin|JAXB2 FixJAXB1058 Plugin]]
 * [[Sample Projects]]
   * [[basic|Sample Project basic]]
   * [[po|Sample Project po]]
