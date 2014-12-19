@@ -24,6 +24,7 @@ JAXB2 Basics is an [open source](https://github.com/highsource/jaxb2-basics/blob
 * [[Simplify Plugin|JAXB2 Simplify Plugin]] - simplifies weird properties like `aOrBOrC`.
 * [[EnumValue Plugin|JAXB2 EnumValue Plugin]] - makes all the generated enums implement the `EnumValue<T>` interface.
 * JAXBIndex Plugin - generated `jaxb.index` files listing schema-derived classes.
+* [[FixJAXB1058 Plugin|JAXB2 FixJAXB1058 Plugin]] - fixes [JAXB-1058](https://java.net/jira/browse/JAXB-1058).
 
 Documentation is currently being moved from the old site:
 
