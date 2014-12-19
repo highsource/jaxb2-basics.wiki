@@ -2,8 +2,8 @@
 
 [JAXB2 Basics releases](https://github.com/highsource/jaxb2-basics/releases) include a few sample projects:
 
-* `jaxb2-basics-sample-*FOO*-*VERSION*-ant.src.zip` - Ant sample projects
-* `jaxb2-basics-sample-*FOO*-*VERSION*-maven.src.zip` - Maven sample projects
+* `jaxb2-basics-sample-<FOO>-<VERSION>-ant.src.zip` - Ant sample projects
+* `jaxb2-basics-sample-<FOO>-<VERSION>-maven.src.zip` - Maven sample projects
 
 These are ready-to-build sample projects which demonstrate usage of the JAXB2 Basics plugins in Maven or Ant projects.
 
