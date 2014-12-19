@@ -11,4 +11,4 @@ See [releases](https://github.com/highsource/maven-jaxb2-plugin/releases):
 
 # Usage #
 
-See [[Sample Projects] for information on usage.
+See [[Sample Projects]] for information on usage.
