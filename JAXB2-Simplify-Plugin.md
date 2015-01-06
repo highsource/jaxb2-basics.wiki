@@ -1,6 +1,6 @@
 # JAXB2 Simlify plugin
 
-This plugin allows simplifying "complex" properties (ex. `aOrBOrC` generated from repeatable choices) into several "simple" properties (ex. `a`, `b`, `c`).
+This plugin allows simplifying "complex" properties (ex. `fooOrBarOrBaz` generated from repeatable choices) into several "simple" properties (ex. `foo`, `bar`, `baz`).
 
 # Usage
 
@@ -41,15 +41,15 @@ This plugin allows simplifying "complex" properties. Thes properties are often g
 ```xml
 	<xs:complexType name="typeWithReferencesProperty">
 		<xs:choice maxOccurs="unbounded">
-			<xs:element name="a" type="someType"/>
-			<xs:element name="b" type="someType"/>
+			<xs:element name="foo" type="someType"/>
+			<xs:element name="bar" type="someType"/>
 		</xs:choice> 
 	</xs:complexType>
 
 	<xs:complexType name="typeWithElementsProperty">
 		<xs:choice maxOccurs="unbounded">
-			<xs:element name="a" type="xs:string"/>
-			<xs:element name="b" type="xs:int"/>
+			<xs:element name="foo" type="xs:string"/>
+			<xs:element name="bar" type="xs:int"/>
 		</xs:choice> 
 	</xs:complexType>
 ````
@@ -58,18 +58,18 @@ By default, XJC will generate complex properties modelling several references or
 
 ```java
     @XmlElementRefs({
-        @XmlElementRef(name = "a", type = JAXBElement.class),
-        @XmlElementRef(name = "b", type = JAXBElement.class)
+        @XmlElementRef(name = "foo", type = JAXBElement.class),
+        @XmlElementRef(name = "bar", type = JAXBElement.class)
     })
-    protected List<JAXBElement<SomeType>> aOrB;
+    protected List<JAXBElement<SomeType>> fooOrBar;
 ```
 
 ```java
     @XmlElements({
-        @XmlElement(name = "a", type = String.class)
-        @XmlElement(name = "b", type = Integer.class),
+        @XmlElement(name = "foo", type = String.class)
+        @XmlElement(name = "bar", type = Integer.class),
     })
-    protected List<Serializable> aOrB;
+    protected List<Serializable> fooOrBar;
 ```
 
 These complex properties are required to model complex content of the XML schema adequately, i.e. to maintain the order of the elements in the repeatable choice.
@@ -89,8 +89,8 @@ Consider the following choice:
 ```xml
 	<xs:complexType name="typeWithElementsProperty">
 		<xs:choice maxOccurs="unbounded">
-			<xs:element name="a" type="xs:string"/>
-			<xs:element name="b" type="xs:int"/>
+			<xs:element name="foo" type="xs:string"/>
+			<xs:element name="bar" type="xs:int"/>
 		</xs:choice> 
 	</xs:complexType>
 ```
@@ -99,10 +99,10 @@ Normally this would generate a complex elements property:
 
 ```java
     @XmlElements({
-        @XmlElement(name = "a", type = String.class)
-        @XmlElement(name = "b", type = Integer.class),
+        @XmlElement(name = "foo", type = String.class)
+        @XmlElement(name = "bar", type = Integer.class),
     })
-    protected List<Serializable> aOrB;
+    protected List<Serializable> fooOrBar;
 ```
 
 Note that it models two elements with different names and types in one property. if you want to avoid this, you can use the `simplify:as-element-property` customization:
@@ -119,7 +119,7 @@ Alternatively place your customization on the type:
 
 ```xml
 <jaxb:bindings node="xs:complexType[@name='typeWithElementsProperty']">
-	<simplify:property name="aOrB">
+	<simplify:property name="fooOrBar">
 		<simplify:as-element-property/>
 	</simplify:property>
 </jaxb:bindings>
@@ -134,8 +134,8 @@ Alternatively place your customization on the type:
 					<simplify:as-element-property/>
 				</xs:appinfo>
 			</xs:annotation>
-			<xs:element name="a" type="xs:string"/>
-			<xs:element name="b" type="xs:int"/>
+			<xs:element name="foo" type="xs:string"/>
+			<xs:element name="bar" type="xs:int"/>
 		</xs:choice> 
 	</xs:complexType>
 ```
@@ -146,24 +146,24 @@ Alternatively:
 	<xs:complexType name="typeWithElementsProperty">
 		<xs:annotation>
 			<xs:appinfo>
-				<simplify:property name="aOrB">
+				<simplify:property name="fooOrBar">
 					<simplify:as-element-property/>
 				</simplify:property>
 			</xs:appinfo>
 		</xs:annotation>
 		<xs:choice maxOccurs="unbounded">
-			<xs:element name="a" type="xs:string"/>
-			<xs:element name="b" type="xs:int"/>
+			<xs:element name="foo" type="xs:string"/>
+			<xs:element name="bar" type="xs:int"/>
 		</xs:choice> 
 	</xs:complexType>
 ```
 This will split one complex property into two simple ones:
 
 ```java
-    @XmlElement(name = "a", type = String.class)
-    protected List<String> a;
-    @XmlElement(name = "b", type = Integer.class)
-    protected List<Integer> b;
+    @XmlElement(name = "foo", type = String.class)
+    protected List<String> foo;
+    @XmlElement(name = "bar", type = Integer.class)
+    protected List<Integer> bar;
 ```
 
 As you can see, you will also get better typing.
@@ -175,8 +175,8 @@ Consider the following choice:
 ```xml
 	<xs:complexType name="typeWithReferencesProperty">
 		<xs:choice maxOccurs="unbounded">
-			<xs:element name="a" type="someType"/>
-			<xs:element name="b" type="someType"/>
+			<xs:element name="foo" type="someType"/>
+			<xs:element name="bar" type="someType"/>
 		</xs:choice> 
 	</xs:complexType>
 ```
@@ -185,10 +185,10 @@ This will normally generate a property like:
 
 ```java
     @XmlElementRefs({
-        @XmlElementRef(name = "a", type = JAXBElement.class),
-        @XmlElementRef(name = "b", type = JAXBElement.class)
+        @XmlElementRef(name = "foo", type = JAXBElement.class),
+        @XmlElementRef(name = "bar", type = JAXBElement.class)
     })
-    protected List<JAXBElement<SomeType>> aOrB;
+    protected List<JAXBElement<SomeType>> fooOrBar;
 ```
 
 You can use the `simplify:as-element-property` element to remodel this complex property as two element properties or `simplify:as-reference-property` as two reference properties.
@@ -200,7 +200,7 @@ Not that in the case of a reference property, you have to customize one of the `
 * In the bindings file:
 
 ```xml
-<jaxb:bindings node="xs:complexType [@name='typeWithReferencesProperty']/xs:choice/xs:element[@name='a']">
+<jaxb:bindings node="xs:complexType [@name='typeWithReferencesProperty']/xs:choice/xs:element[@name='foo']">
 	<simplify:as-element-property/>
 </jaxb:bindings>
 ```
@@ -209,7 +209,7 @@ Alternatively:
 
 ```xml
 <jaxb:bindings node="xs:complexType [@name='typeWithReferencesProperty']">
-	<simplify:property name="aOrB">
+	<simplify:property name="fooOrBar">
 		<simplify:as-element-property/>
 	</simplify:property>
 </jaxb:bindings>
@@ -220,14 +220,14 @@ Alternatively:
 ```xml
 	<xs:complexType name="typeWithReferencesProperty">
 		<xs:choice maxOccurs="unbounded">
-			<xs:element name="a" type="someType">
+			<xs:element name="foo" type="someType">
 				<xs:annotation>
 					<xs:appinfo>
 						<simplify:as-element-property/>
 					</xs:appinfo>
 				</xs:annotation>
 			</xs:element>
-			<xs:element name="b" type="someType"/>
+			<xs:element name="bar" type="someType"/>
 		</xs:choice> 
 	</xs:complexType>
 ```
@@ -238,24 +238,24 @@ Alternatively:
 	<xs:complexType name="typeWithReferencesProperty">
 		<xs:annotation>
 			<xs:appinfo>
-				<simplify:property name="aOrB">
+				<simplify:property name="fooOrBar">
 					<simplify:as-element-property/>
 				</simplify:property>
 			</xs:appinfo>
 		</xs:annotation>
 		<xs:choice maxOccurs="unbounded">
-			<xs:element name="a" type="someType"/>
-			<xs:element name="b" type="someType"/>
+			<xs:element name="foo" type="someType"/>
+			<xs:element name="bar" type="someType"/>
 		</xs:choice> 
 	</xs:complexType>
 ```
 Result:
 
 ```java
-    @XmlElement(name = "a")
-    protected List<SomeType> a;
-    @XmlElement(name = "b")
-    protected List<SomeType> b;
+    @XmlElement(name = "foo")
+    protected List<SomeType> foo;
+    @XmlElement(name = "bar")
+    protected List<SomeType> bar;
 ```
 
 ### As reference properties
@@ -263,14 +263,14 @@ Result:
 ```xml
 	<xs:complexType name="typeWithReferencesProperty">
 		<xs:choice maxOccurs="unbounded">
-			<xs:element name="a" type="someType">
+			<xs:element name="foo" type="someType">
 				<xs:annotation>
 					<xs:appinfo>
 						<simplify:as-reference-property/>
 					</xs:appinfo>
 				</xs:annotation>
 			</xs:element>
-			<xs:element name="b" type="someType"/>
+			<xs:element name="bar" type="someType"/>
 		</xs:choice> 
 	</xs:complexType>
 ```
@@ -281,27 +281,49 @@ Alternatively:
 	<xs:complexType name="typeWithReferencesProperty">
 		<xs:annotation>
 			<xs:appinfo>
-				<simplify:property name="aOrB">
+				<simplify:property name="fooOrBar">
 					<simplify:as-reference-property/>
 				</simplify:property>
 			</xs:appinfo>
 		</xs:annotation>
 		<xs:choice maxOccurs="unbounded">
-			<xs:element name="a" type="someType"/>
-			<xs:element name="b" type="someType"/>
+			<xs:element name="foo" type="someType"/>
+			<xs:element name="bar" type="someType"/>
 		</xs:choice> 
 	</xs:complexType>
 ```
 
 Result:
 ```java
-    @XmlElementRef(name = "a", type = JAXBElement.class)
-    protected List<JAXBElement<SomeType>> a;
-    @XmlElementRef(name = "b", type = JAXBElement.class)
-    protected List<JAXBElement<SomeType>> b;
+    @XmlElementRef(name = "foo", type = JAXBElement.class)
+    protected List<JAXBElement<SomeType>> foo;
+    @XmlElementRef(name = "bar", type = JAXBElement.class)
+    protected List<JAXBElement<SomeType>> bar;
 ```
 
 Element properties are simpler to work with than reference properties, but you may need to retain reference properties if you have substitution groups, for instance.
+
+# Options 
+
+## Pluralization
+
+Optionally, the names of generated collections can be automatically pluralized, i.e. 
+```xml
+<xs:choice maxOccurs="unbounded">
+	<xs:element name="foo" type="FooType"/>
+	<xs:element name="Child" type="ChildType"/>
+</xs:choice> 
+```
+can automatically generate
+```java
+    @XmlElement(name = "foo", type = FooType)
+    protected List<FooType> foos;
+    @XmlElement(name = "Child", type = ChildType)
+    protected List<ChildType> Children;
+```
+
+Notice the correct plural form for both generated list names.
+
 
 # Limitations
 
