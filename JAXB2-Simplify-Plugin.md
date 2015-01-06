@@ -308,23 +308,29 @@ Element properties are simpler to work with than reference properties, but you m
 
 ## Pluralization
 
-Optionally, the names of generated collections can be automatically pluralized, i.e. 
+The **`-Xsimplify-usePluralForm=true`** option turns on pluralization of the names of generated collection properties.
+
+Consider the following schema fragment:
+
 ```xml
 <xs:choice maxOccurs="unbounded">
-	<xs:element name="foo" type="FooType"/>
-	<xs:element name="Child" type="ChildType"/>
+	<xs:element name="child" type="xs:dateTime" maxOccurs="unbounded" />
+	<xs:element name="foot" type="xs:duration" maxOccurs="unbounded" />
+	<xs:element name="foo" type="xs:int" maxOccurs="unbounded" />
 </xs:choice> 
 ```
-can automatically generate
+
+If pluralization is turned on, you'll get the following properties:
+
 ```java
-    @XmlElement(name = "foo", type = FooType)
-    protected List<FooType> foos;
-    @XmlElement(name = "Child", type = ChildType)
-    protected List<ChildType> Children;
+@XmlElement(name = "foot")
+protected List<Duration> feet;
+@XmlElement(name = "foo", type = Integer.class)
+protected List<Integer> foos;
+@XmlElement(name = "child", type = String.class)
 ```
 
-Notice the correct plural form for both generated list names.
-
+To retain backwards compatibility, pluralization is **turned off** by default.
 
 # Limitations
 
