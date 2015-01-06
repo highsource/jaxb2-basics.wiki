@@ -7,6 +7,7 @@ This plugin allows simplifying "complex" properties (ex. `fooOrBarOrBaz` generat
 * [[Add|Using JAXB2 Basics Plugins]] JAXB2 Basics to your build
 * The plugin is activated by the **`-Xsimplify`** command line option.
 * Declare `http://jaxb2-commons.dev.java.net/basic/simplify` as an extension namespace.
+* *Optionally* add **`-Xsimplify-usePluralForm=true`** if you want collection property names to be pluralized (`foo` -> `foos`). Please see the [pluralization option](#pluralization) for more information.
 
 In the schema directly:
 
