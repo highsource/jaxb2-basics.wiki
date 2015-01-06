@@ -1,4 +1,4 @@
-# JAXB2 Simlify plugin
+# JAXB2 Simplify plugin
 
 This plugin allows simplifying "complex" properties (ex. `fooOrBarOrBaz` generated from repeatable choices) into several "simple" properties (ex. `foo`, `bar`, `baz`).
 
