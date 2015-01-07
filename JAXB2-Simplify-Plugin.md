@@ -315,7 +315,7 @@ Consider the following schema fragment:
 ```xml
 <xs:choice maxOccurs="unbounded">
 	<xs:element name="child" type="xs:dateTime" maxOccurs="unbounded" />
-	<xs:element name="foot" type="xs:duration" maxOccurs="unbounded" />
+	<xs:element name="foot" type="xs:string" maxOccurs="unbounded" />
 	<xs:element name="foo" type="xs:int" maxOccurs="unbounded" />
 </xs:choice> 
 ```
@@ -323,11 +323,14 @@ Consider the following schema fragment:
 If pluralization is turned on, you'll get the following properties:
 
 ```java
-@XmlElement(name = "foot")
-protected List<Duration> feet;
+@XmlElement(name = "child", type = Date.class)
+protected List<Date> children;
+
+@XmlElement(name = "foot", type = String.class)
+protected List<String> feet;
+
 @XmlElement(name = "foo", type = Integer.class)
 protected List<Integer> foos;
-@XmlElement(name = "child", type = String.class)
 ```
 
 To retain backwards compatibility, pluralization is **turned off** by default.
