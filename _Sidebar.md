@@ -1,5 +1,6 @@
 * [[JAXB2 Basics Plugins]]
   * [[Using JAXB2 Basics Plugins]]
+  * [[JSR-305 Support]]
   * [[SimpleEquals Plugin|JAXB2 SimpleEquals Plugin]]
   * [[SimpleHashCode Plugin|JAXB2 SimpleHashCode Plugin]]
   * [[Equals Plugin|JAXB2 Equals Plugin]]
