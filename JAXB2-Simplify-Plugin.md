@@ -206,7 +206,7 @@ Not that in the case of a reference property, you have to customize one of the `
 </jaxb:bindings>
 ```
 
-Alternatively:
+In some cases XJC does not attach customizations to these elements. Alternatively, you can customize your properties via the class:
 
 ```xml
 <jaxb:bindings node="xs:complexType [@name='typeWithReferencesProperty']">
