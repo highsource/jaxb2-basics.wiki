@@ -1,4 +1,4 @@
-# JAXB2 HashCodeEquals Plugin #
+# JAXB2 SimpleHashCode Plugin #
 
 Adds deep, reflection-free, runtime-free `hashCode()` methods to the schema-derived classes.
 
