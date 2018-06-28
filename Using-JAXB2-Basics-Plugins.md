@@ -55,6 +55,23 @@ In Maven builds, you have to list your JAXB plugin artifacts in `configuration/p
 </project>
 ```
 
+Some of the JAXB2 Basics plugins (like `hashCode`, `equals`, `toString`, `copyable`, `mergeable`) have a runtime dependency to `org.jvnet.jaxb2_commons:jaxb2-basics-runtime`. This means you will need to include `jaxb2-basics-runtime` into the dependencies of your project:
+
+```xml
+<project ...>
+
+	<dependencies>
+		<dependency>
+			<groupId>org.jvnet.jaxb2_commons</groupId>
+			<artifactId>jaxb2-basics-runtime</artifactId>
+			<version>...</version>
+		</dependency>
+		...
+	</dependencies>
+	...
+</project>
+```
+
 ## Using JAXB plugins with Ant
 
 Assume your libraries (`*.jar` files) are placed in the `lib` directory. Below is the possible code generation target of an Ant build script:
