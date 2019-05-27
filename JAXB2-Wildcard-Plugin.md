@@ -28,8 +28,8 @@ For instance, if you want this property to be generated in the LAX style, add th
 ```
 <?xml version="1.0"?>
 <xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
-    xmlns:jaxb="https://web.archive.org/web/20161224141313/http://java.sun.com/xml/ns/jaxb"
-    xmlns:wildcard="https://web.archive.org/web/20161224141313/http://jaxb2-commons.dev.java.net/basic/wildcard"
+    xmlns:jaxb="http://java.sun.com/xml/ns/jaxb"
+    xmlns:wildcard="http://jaxb2-commons.dev.java.net/basic/wildcard"
     jaxb:version="2.1"
     jaxb:extensionBindingPrefixes="wildcard">
  
@@ -62,9 +62,9 @@ Accordingly, other customization elements you can use are wildcard:strict and wi
 Since 0.6.4 you can apply this customization globally to all schemas:
 ```
 <jaxb:bindings
-    xmlns:jaxb="https://web.archive.org/web/20161224141313/http://java.sun.com/xml/ns/jaxb"
+    xmlns:jaxb="http://java.sun.com/xml/ns/jaxb"
     xmlns:xsd="http://www.w3.org/2001/XMLSchema"
-    xmlns:wildcard="https://web.archive.org/web/20161224141313/http://jaxb2-commons.dev.java.net/basic/wildcard"
+    xmlns:wildcard="http://jaxb2-commons.dev.java.net/basic/wildcard"
     jaxb:extensionBindingPrefixes="wildcard"
  
     jaxb:version="2.1">
