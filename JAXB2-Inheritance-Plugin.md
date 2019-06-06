@@ -26,7 +26,7 @@ Activate the plugin using `-Xinheritance` switch.
 </execution>
 ```
 ### Interface implementation
-In your bindings.xjb use `inheritance:inherit` inside `jaxb:bindings" to add java interface to a generated class.
+In your bindings.xjb use `inheritance:inherit` inside `jaxb:bindings` to add java interface to a generated class.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
