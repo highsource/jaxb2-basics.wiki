@@ -17,7 +17,7 @@ JAXB2 Basics is an [open source](https://github.com/highsource/jaxb2-basics/blob
 * ToString Plugin - generates reflection-free `toString()` methods.
 * Copyable Plugin - generates reflection-free `copy(...)` deep copying.
 * Mergeable Plugin - generates reflection-free `merge(...)` methods to merge data from two source objects into the given object.
-* Inheritance Plugin - makes schema-derived classes extend certain class or implement certain interfaces.
+* [[Inheritance Plugin|JAXB2-Inheritance-Plugin]] - makes schema-derived classes extend certain class or implement certain interfaces.
 * [[Wildcard Plugin|JAXB2 Wildcard Plugin]] - allows you to specify the wildcard mode for the wildcard properties.
 * AutoInheritance Plugin - makes classes derived from global elements or complex types extend or implement certain classes or interfaces automatically.
 * [[Setters Plugin|JAXB2 Setters Plugin]] - generates setters for collections.
