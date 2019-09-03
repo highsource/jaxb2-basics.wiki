@@ -1,5 +1,3 @@
-# JAXB2 SimpleEquals Plugin #
-
 Adds deep, reflection-free, runtime-free `equals(...)` methods to the schema-derived classes.
 
 This plugin also handles `JAXBElement`s and, arrays and primitive types to generate the best possible `equals(...)` methods.
