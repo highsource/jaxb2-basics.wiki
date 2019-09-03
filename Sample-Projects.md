@@ -1,5 +1,3 @@
-# Sample Projects #
-
 [JAXB2 Basics releases](https://github.com/highsource/jaxb2-basics/releases) include a few sample projects:
 
 * `jaxb2-basics-sample-<FOO>-<VERSION>-ant.src.zip` - Ant sample projects
