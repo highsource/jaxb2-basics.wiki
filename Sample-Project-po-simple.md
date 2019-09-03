@@ -1,5 +1,3 @@
-# Sample Project `po-simple`
-
 This sample project demonstrates the usage of the [[JAXB2 SimpleEquals Plugin]] and the [[JAXB2 SimpleHashCode Plugin]].
 
 # Files #
