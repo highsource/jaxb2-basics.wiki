@@ -1,5 +1,3 @@
-# JAXB2 Setters Plugin
-
 By default, XJC does not generate setters for collection. JAXB2 Setters Plugin generates missing setters.
 
 # Usage
