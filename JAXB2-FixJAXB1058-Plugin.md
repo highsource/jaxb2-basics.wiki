@@ -1,5 +1,3 @@
-# JAXB2 FixJAXB1058 Plugin #
-
 Fixes [JAXB-1058](https://github.com/eclipse-ee4j/jaxb-ri/issues/1058).
 
 ## Usage ##
