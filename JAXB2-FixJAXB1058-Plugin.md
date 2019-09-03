@@ -1,6 +1,6 @@
 # JAXB2 FixJAXB1058 Plugin #
 
-Fixes [JAXB-1058](https://java.net/jira/browse/JAXB-1058).
+Fixes [JAXB-1058](https://github.com/eclipse-ee4j/jaxb-ri/issues/1058).
 
 ## Usage ##
 
