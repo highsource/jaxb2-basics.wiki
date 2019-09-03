@@ -1,5 +1,3 @@
-# JAXB2 EnumValue Plugin
-
 JAXB2 EnumValue plugin makes enums implement the `EnumValue<T>` interface. This allows generic access to the original enum values.
 
 ```java
