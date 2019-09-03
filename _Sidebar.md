@@ -19,4 +19,4 @@
 * [[Sample Projects]]
   * [[basic|Sample Project basic]]
   * [[po|Sample Project po]]
-  * [[po-simple|Sample Project po-simple]]
+  * [[po-simple|Sample-Project-po‐simple]]
