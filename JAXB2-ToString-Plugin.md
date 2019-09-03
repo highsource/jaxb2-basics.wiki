@@ -1,5 +1,3 @@
-# JAXB2 ToString Plugin #
-
 Adds reflection-free strategy-based `toString(...)` methods to the schema-derived classes.
 
 Generated classes will implement the `org.jvnet.jaxb2_commons.lang.ToString2` interface which, in addition to `toString` declares `append` and `appendFields` methods. Below is an example:
